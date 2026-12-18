@@ -1,0 +1,6 @@
+<h2>材料 A · 第 12 题（演示）</h2>
+<p>柱状图数据转录</p>
+<table><thead><tr><th><p>组别</p></th><th><p>人数（人）</p></th></tr></thead><tbody><tr><td><p>甲</p></td><td><p>12</p></td></tr><tr><td><p>乙</p></td><td><p>18</p></td></tr></tbody></table>
+<p>题目：甲组人数占两组总人数的比例是多少？</p>
+<p>学生原答：<latex>\frac{12}{18}=\frac{2}{3}</latex></p>
+<p>教师批注：请检查分母，题目问的是两组总人数。</p>
